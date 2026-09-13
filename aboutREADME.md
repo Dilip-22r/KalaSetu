@@ -168,3 +168,7 @@ The backend implements a comprehensive "Defense in Depth" strategy:
 *   **Microservices Transition:** The current monolithic Node.js backend uses a strict Controller-Route pattern. This decoupling allows specific features (e.g., the Chat/Socket server or Image Processing) to be easily extracted into isolated microservices as traffic scales.
 *   **Horizontal Scaling:** Since sessions are primarily JWT-based (stateless), the backend can be horizontally scaled behind a load balancer without sticky session issues.
 *   **CDN Integration:** Moving static asset delivery (user uploads) from the backend directly to a Cloud Object Storage (like AWS S3) sitting behind a CDN (Cloudflare/CloudFront) will be the next major scalability leap.
+
+### Development Note
+
+The project is developed with separate frontend and backend services for easier local testing and deployment.
